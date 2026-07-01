@@ -24,14 +24,14 @@ const Navbar = () => {
         <div className="flex justify-between h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2 group">
-            <div className="w-10 h-10 gradient-primary rounded-xl flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-300">
+            {/* <div className="w-10 h-10 gradient-primary rounded-xl flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-300">
               {/* <Search className="w-5 h-5 text-white" /> */}
-              <img src="" alt="" />
-            </div>
+              {/*<img src="" alt="" />
+            </div> */}
             <span className="text-xl font-bold text-gradient hidden sm:block">
               Lost in Campus
             </span>
-          </Link>
+           </Link> 
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center space-x-1">
